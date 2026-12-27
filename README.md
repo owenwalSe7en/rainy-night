@@ -48,7 +48,7 @@ In the desktop app: click **+** next to the prompt box, then **Plugins**, then *
 - **A painting behind your work.** The desk sits behind the conversation, with your messages and Claude's on dark cards so they stay easy to read.
 - **Green means done.** When a session finishes, its dot flashes green six times, then stays green. You see it from whichever session you're in.
 - **More room when you close the sidebar.** The painting carries on underneath it, so closing the menu shows the whole lamp, more window and a row of records.
-- **Near-black everything else.** Quiet panels, soft white text, no loud accent color.
+- **Near-black everything else.** Quiet panels and soft white text, so the lamp is the brightest thing in the room.
 
 ## A painting made of 127,642 characters
 
