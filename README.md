@@ -50,7 +50,7 @@ In the desktop app: click **+** next to the prompt box, then **Plugins**, then *
 - **More room when you close the sidebar.** The painting carries on underneath it, so closing the menu shows the whole lamp, more window and a row of records.
 - **Near-black everything else.** Quiet panels and soft white text, so the lamp is the brightest thing in the room.
 
-## A painting made of 127,642 characters
+## A painting made of 128,698 characters
 
 <p align="center">
   <img src="assets/details.jpg" width="100%" alt="Three close-ups of the painting: the orange lamp and its reflection in the glass, a pink record sleeve beside a coffee cup, and the black cat asleep on a cushion.">

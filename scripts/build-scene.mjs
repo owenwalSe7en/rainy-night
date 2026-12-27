@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { BOOK } from './book.mjs'
 
 const [, , work, prefix, preview] = process.argv
 const here = dirname(fileURLToPath(import.meta.url))
@@ -17,10 +18,12 @@ const BAND = 260 // the part of the room the sidebar covers, left of the paintin
 const W = BAND + 1520 // the whole room: that part, then the painting
 
 // One picture, so nothing shows where the painting begins: flat shapes with a soft
-// edge, the raindrops and glints over them, then the faint dotted screen the original has.
+// edge, the raindrops and glints over them, the book the painting only shows part of, then
+// the faint dotted screen the original has.
 const art =
   `<svg width="${W}" height="${H}" viewBox="${meta.PAD} ${meta.PAD} ${meta.w0} ${meta.h0}" preserveAspectRatio="none">${body}</svg>` +
   marks +
+  BOOK +
   `<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#000" opacity=".07"/></pattern>` +
   `<rect width="${W}" height="${H}" fill="url(#dots)"/>`
 
