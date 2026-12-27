@@ -1,16 +1,15 @@
-<p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="A painted desk at night by a rain-streaked window: a glowing orange mushroom lamp, stacks of records, coffee cups and a sleeping black cat. A neon sign in the window reads Rainy Night.">
-</p>
+# Rainy Night
 
-<p align="center">
-  <b>Your Claude sessions, at a desk by the window, while it rains.</b>
-</p>
+A dark theme for the Claude desktop app. It adds a background image and flashes a session's dot green when the session finishes.
 
-<p align="center">
-  <a href="#install"><img src="https://img.shields.io/badge/install-one_line-e8622c?style=for-the-badge&labelColor=131211" alt="Install with one line"></a>
-  <img src="https://img.shields.io/badge/Claude-desktop_mod-e8622c?style=for-the-badge&labelColor=131211" alt="A mod for the Claude desktop app">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-32d74b?style=for-the-badge&labelColor=131211" alt="Code under the MIT license"></a>
-</p>
+<img src="assets/banner.jpg" width="100%" alt="The theme's background: a desk at night by a rainy window, with an orange lamp, stacks of records, coffee cups and a black cat.">
+
+## Features
+
+- **Background:** an illustrated desk and window behind every conversation. Messages sit on dark panels so text stays readable.
+- **Session status:** when a session finishes, its dot flashes green six times, then stays green. You can see this from any other session. Working sessions keep the app's gray dot.
+- **Sidebar:** the background continues under the sidebar, so closing it shows more of the image.
+- **Colors:** near-black panels with off-white text.
 
 ## Install
 
@@ -20,81 +19,67 @@ In a terminal session of Claude Code:
 /plugin install rainy-night --marketplace owenwalSe7en/rainy-night
 ```
 
-Answer `y`, press Enter, and every session you open in the Claude desktop app has the look.
+Answer `y` and press Enter. The theme applies to all your sessions in the desktop app.
 
-<details>
-<summary><b>From your shell, or from the desktop app</b></summary>
-
-<br>
-
-From a shell:
+From a shell instead:
 
 ```sh
 claude plugin install rainy-night --marketplace owenwalSe7en/rainy-night
 ```
 
-In the desktop app: click **+** next to the prompt box, then **Plugins**, then **Add marketplace** with `owenwalSe7en/rainy-night`, then **Add plugin**.
+From the desktop app instead: click **+** next to the prompt box, then **Plugins**, then **Add marketplace** with `owenwalSe7en/rainy-night`, then **Add plugin**.
 
-</details>
+## Preview
 
-## See it
+<img src="assets/demo.gif" width="100%" alt="A session finishes and its dot in the sidebar flashes green. The sidebar then closes, showing more of the background.">
 
-<p align="center">
-  <img src="assets/demo.gif" width="100%" alt="A session finishes its work and its dot in the sidebar turns green and flashes. Then the sidebar closes and the rest of the painted room slides into view.">
-</p>
+A rendered preview made from the theme's background and colors, not a screen recording.
 
-<p align="center"><sub>A rendered preview, drawn from the mod's own scene and colors.</sub></p>
+## Limitations
 
-- **A painting behind your work.** The desk sits behind the conversation, with your messages and Claude's on dark cards so they stay easy to read.
-- **Green means done.** When a session finishes, its dot flashes green six times, then stays green. You see it from whichever session you're in.
-- **More room when you close the sidebar.** The painting carries on underneath it, so closing the menu shows the whole lamp, more window and a row of records.
-- **Near-black everything else.** Quiet panels and soft white text, so the lamp is the brightest thing in the room.
+- The background appears in the desktop app only. Terminal sessions are unchanged.
+- The background is still. The rain doesn't move.
+- The green dot color is shared with focus rings, checkboxes and switches, so those are green too.
+- When one session finishes, every green dot on screen flashes.
+- The theme is always dark, regardless of your light or dark setting.
+- Tested on macOS with Claude Code 2.1.341 and 2.1.355. The phone version of the background is untested.
 
-## A painting made of 128,698 characters
+## Customize
 
-<p align="center">
-  <img src="assets/details.jpg" width="100%" alt="Three close-ups of the painting: the orange lamp and its reflection in the glass, a pink record sleeve beside a coffee cup, and the black cat asleep on a cushion.">
-</p>
-
-The app takes no photo as a background. It draws vector shapes, and it leaves the background blank once they pass 131,072 characters. So there is no image file in this mod: the whole room is 50 flat colors and 440 strokes of rain and glint, traced to spend its characters where your eye goes first. The cat gets a palette of its own, or it would vanish into the dark.
-
-The flash is a trick too. A mod can't animate that dot, but it can set the theme. So the session that finishes leaves a note, every open session checks for one each second, and the one you're looking at switches its green between dim and bright.
-
-The tracer is in [`scripts/`](scripts), if you like that sort of thing.
-
-## Make it yours
-
-Fork it, then change these:
+Fork the repo and edit these files:
 
 | To change | Edit |
 | --- | --- |
-| The green, the panels, the text colors | [`hooks/look.ts`](hooks/look.ts) |
-| How dark the painting sits behind the conversation | `glass.opacity` in [`hooks/look.ts`](hooks/look.ts) |
-| How long and how fast the dot flashes | [`hooks/flash.ts`](hooks/flash.ts) |
+| Colors | [`hooks/look.ts`](hooks/look.ts) |
+| How dim the background is behind the conversation | `glass.opacity` in [`hooks/look.ts`](hooks/look.ts) |
+| Flash length and speed | [`hooks/flash.ts`](hooks/flash.ts) |
 
-`claude plugin test .` checks that the look loads, the dot flashes when it should, and the painting stays under the app's limit.
+Run `claude plugin test .` to check that the theme loads, the dot flashes and the background is within the app's size limit.
 
-## Good to know
+## How it works
 
-- The painting shows in the desktop app. Terminal sessions look the same as before.
-- The rain is painted, so it doesn't move.
-- The dot shares its color with a few other things, so focus rings, ticked boxes and switches turn green too. When one session finishes, every green dot on screen flashes.
-- It's a dark look, whatever your light or dark setting.
-- Tested on a Mac with Claude Code 2.1.341 and 2.1.355. It includes a phone version of the scene, which hasn't been tried on a phone yet.
+<img src="assets/details.jpg" width="100%" alt="Three close-ups of the background: the lamp, a record sleeve beside a coffee cup, and the sleeping cat.">
 
-## Turn it off
+- The app's theme API draws vector shapes, not image files, and leaves the background blank above 131,072 characters. The background is an SVG of 128,698 characters: 50 flat colors plus short strokes for rain and highlights. The scripts that generate it are in [`scripts/`](scripts).
+- A mod can't animate the session dot, but it can change the theme's colors. The finished session writes a note to shared storage, other open sessions check for it once a second, and the green alternates between dim and bright.
+
+## Update or remove
+
+```sh
+claude plugin update rainy-night@rainy-night
+```
 
 ```sh
 claude plugin disable rainy-night@rainy-night
 ```
 
-Swap `disable` for `uninstall` to remove it.
+To remove it, use `uninstall` in place of `disable`.
 
-## Credits and license
+## License
 
-The code is under the [MIT license](LICENSE). Two things in this repo are [not covered by it](NOTICE.md):
+The code is under the [MIT license](LICENSE). Two things are [not covered by it](NOTICE.md):
 
-- **The painting** (`hooks/scene.ts` and everything in `assets/`). It's traced from the rainy-night desk on X's Writer page. Please don't reuse it outside this mod.
-- **`hooks/make-colors.js`** and its types, which come with Claude Code's own tools for making mods.
+- **The background art** (`hooks/scene.ts` and `assets/`). It is traced from the rainy desk image on X's Writer page. Please don't reuse it outside this theme.
+- **`hooks/make-colors.js`** and its types, which come with Claude Code's tools for making mods.
 
-This is a fan-made mod. It isn't made or endorsed by Anthropic or X.
+This is an unofficial project, not made or endorsed by Anthropic or X.

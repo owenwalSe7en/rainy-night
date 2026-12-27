@@ -7,7 +7,7 @@
     {
       "name": "rainy-night",
       "source": "./",
-      "description": "A rainy-night look for the Claude desktop app: a painted desk by a wet window, near-black panels, and a green flash when a session finishes."
+      "description": "Dark theme for the Claude desktop app. Adds a background and flashes session dots green when done."
     }
   ]
 }
