@@ -1,0 +1,13 @@
+{
+  "name": "rainy-night",
+  "owner": {
+    "name": "owenwalSe7en"
+  },
+  "plugins": [
+    {
+      "name": "rainy-night",
+      "source": "./",
+      "description": "A rainy-night look for the Claude desktop app: a painted desk by a wet window, near-black panels, and a green flash when a session finishes."
+    }
+  ]
+}

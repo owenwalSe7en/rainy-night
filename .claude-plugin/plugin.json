@@ -1,0 +1,19 @@
+{
+  "name": "rainy-night",
+  "version": "1.0.0",
+  "description": "A rainy-night look for the Claude desktop app: a painted desk by a wet window, near-black panels, and a green flash when a session finishes.",
+  "author": {
+    "name": "owenwalSe7en",
+    "url": "https://github.com/owenwalSe7en"
+  },
+  "homepage": "https://github.com/owenwalSe7en/rainy-night",
+  "repository": "https://github.com/owenwalSe7en/rainy-night",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "look",
+    "dark",
+    "desktop",
+    "rain"
+  ]
+}
